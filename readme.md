@@ -26,7 +26,6 @@ I frequently work with **cloud services, infrastructure, deployments, hardware i
 - Day-to-day experience with hardware and protocol integrations
 - Based in Argentina
 
----
 
 ## Tech Stack
 
@@ -75,7 +74,6 @@ I frequently work with **cloud services, infrastructure, deployments, hardware i
 ![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
 
----
 
 ## What I Like Building
 
@@ -86,7 +84,6 @@ I frequently work with **cloud services, infrastructure, deployments, hardware i
 - Hardware and protocol integrations
 - Performance-oriented solutions
 
----
 
 ## Contact
 
