@@ -14,6 +14,10 @@ I frequently work with **cloud services, infrastructure, deployments, hardware i
 
 ---
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=bsanchezpastor&theme=0)](https://git-wrapped.com/profiles/bsanchezpastor)
+
+---
+
 ## About Me
 
 - Backend Software Engineer
